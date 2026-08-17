@@ -5,7 +5,7 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 import telebot
 import requests
 
-TOKEN = '8821231676:AAHWW9Dn2ndQO-McMvQ0CB9-1_tmJ1VR2fw'
+TOKEN = '8821231676:AAHyd2HuBHLYj_6JBB5Xq3e9eSNXCiOE920'
 CHANNEL_USERNAME = '@musicfortheboss'
 CHANNEL_URL = 'https://t.me/musicfortheboss'
 
