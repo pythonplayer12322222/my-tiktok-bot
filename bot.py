@@ -5,7 +5,7 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 import telebot
 import yt_dlp
 
-TOKEN = '8821231676:AAF_G_kj3ZtoVoapqAoBzcUbp7oBqd_IuiI'
+TOKEN = os.environ.get("8821231676:AAF_G_kj3ZtoVoapqAoBzcUbp7oBqd_IuiI")
 CHANNEL_USERNAME = '@musicfortheboss'
 CHANNEL_URL = 'https://t.me/musicfortheboss'
 
